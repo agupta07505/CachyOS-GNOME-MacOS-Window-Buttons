@@ -82,7 +82,7 @@ export default class MacOsWindowButtonsPreferences extends ExtensionPreferences 
 
         const qtXcbRow = new Adw.SwitchRow({
             title: 'Use Mutter frames for Qt apps',
-            subtitle: 'Set QT_QPA_PLATFORM=xcb so Qt5/Qt6 apps use GTK4/Mutter macOS buttons',
+            subtitle: 'Set QT_QPA_PLATFORM=xcb;wayland so Qt5/Qt6 apps use GTK4/Mutter macOS buttons',
         });
         settings.bind('qt-xcb-frames', qtXcbRow, 'active', Gio.SettingsBindFlags.DEFAULT);
         appsGroup.add(qtXcbRow);

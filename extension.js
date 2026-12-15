@@ -126,7 +126,7 @@ export default class MacOsWindowButtonsExtension extends Extension {
         if (this._settings.get_boolean('qt-xcb-frames')) {
             const current = GLib.getenv('QT_QPA_PLATFORM');
             if (!this._settings.get_boolean('qt-env-managed')) {
-                if (current && current !== 'xcb')
+                if (current && current !== 'xcb' && current !== 'xcb;wayland')
                     return;
                 this._settings.set_boolean('qt-env-managed', true);
             }
@@ -135,8 +135,8 @@ export default class MacOsWindowButtonsExtension extends Extension {
             } catch (e) {
                 console.error(`[${this.uuid}] Failed to write environment.d config:`, e);
             }
-            GLib.setenv('QT_QPA_PLATFORM', 'xcb', true);
-            runSystemctlUser(['set-environment', 'QT_QPA_PLATFORM=xcb']);
+            GLib.setenv('QT_QPA_PLATFORM', 'xcb;wayland', true);
+            runSystemctlUser(['set-environment', 'QT_QPA_PLATFORM=xcb;wayland']);
         } else {
             this._teardownQtEnv();
         }
