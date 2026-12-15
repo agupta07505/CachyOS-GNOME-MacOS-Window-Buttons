@@ -1,7 +1,8 @@
 {
   "uuid": "macos-window-buttons@cachyos-gnome",
-  "name": "macOS Window Buttons",
-  "description": "Converts window close, minimize, and maximize buttons to macOS traffic lights across GNOME, GTK4/Libadwaita, GTK3, and XWayland frames.",
+  "name": "macOS Traffic Light Window Buttons",
+  "description": "Replaces window Close, Minimize, and Maximize buttons with macOS traffic lights across GNOME, GTK4/Libadwaita, GTK3, libdecor-gtk, XWayland frames, Chrome, Firefox, Flatpak, and Qt apps.",
+  "url": "https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons",
   "shell-version": [
     "47",
     "48",

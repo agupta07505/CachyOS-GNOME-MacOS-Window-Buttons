@@ -1,16 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>macOS Window Buttons — CachyOS GNOME Extension</title>
-  <meta name="description" content="GNOME Shell 47–51 extension for CachyOS GNOME that brings authentic macOS traffic light window buttons to GTK4/Libadwaita, GTK3, XWayland, Chrome, Firefox, Flatpaks, and Qt apps.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>macOS Traffic Light Window Buttons | CachyOS GNOME Extension</title>
+  <meta name="description" content="Convert Minimize, Maximize, and Close window buttons into authentic macOS traffic lights on CachyOS GNOME 47-51 across GTK4, Libadwaita, GTK3, XWayland, Chrome, Firefox, Flatpak, and Qt apps.">
+  <meta name="keywords" content="gnome shell extension, cachyos gnome, macos window buttons, macos traffic lights gnome, minimize maximize close macos icons linux, gtk4 libadwaita macos buttons, arch linux gnome mac theme, wayland titlebar buttons, firefox userchrome macos, flatpak gtk4 theme">
+  <meta name="author" content="Animesh Gupta">
+  <link rel="canonical" href="https://agupta07505.github.io/CachyOS-GNOME-MacOS-Window-Buttons/">
+  <link rel="sitemap" href="https://agupta07505.github.io/CachyOS-GNOME-MacOS-Window-Buttons/sitemap.xml">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="macOS Traffic Light Window Buttons — CachyOS GNOME">
+  <meta property="og:description" content="Authentic macOS close, minimize, and maximize traffic light buttons for CachyOS GNOME 47–51.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://agupta07505.github.io/CachyOS-GNOME-MacOS-Window-Buttons/">
+  <meta name="twitter:card" content="summary">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "macOS Traffic Light Window Buttons",
+    "operatingSystem": "Linux (CachyOS / Arch Linux / GNOME 47-51)",
+    "applicationCategory": "DesktopEnhancement",
+    "softwareVersion": "1.0.0",
+    "license": "https://opensource.org/licenses/MIT",
+    "author": {
+      "@type": "Person",
+      "name": "Animesh Gupta",
+      "url": "https://github.com/agupta07505"
+    },
+    "downloadUrl": "https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons/releases/latest/download/gnome-macos-traffic-light-window-buttons-v1.0.0.zip",
+    "url": "https://agupta07505.github.io/CachyOS-GNOME-MacOS-Window-Buttons/"
+  }
+  </script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a class="brand" href="#top">
+  <header class="site-header">
+    <div class="header-left">
+      <button type="button" id="menu-toggle" class="menu-btn" aria-label="Toggle menu">☰</button>
+      <a class="site-title" href="./">
         <span class="brand-dots" aria-hidden="true">
           <span class="dot-mini dot-close"></span>
           <span class="dot-mini dot-min"></span>
@@ -18,59 +47,59 @@
         </span>
         <span>macOS Window Buttons</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#preview">Preview</a>
-        <a href="#install">Install</a>
-        <a href="#compatibility">Compatibility</a>
-        <a href="#settings">Settings</a>
-        <a class="btn-outline" href="https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </nav>
+    </div>
+    <div class="header-right">
+      <a class="header-link" href="download/">Download</a>
+      <a class="header-link" href="https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <button type="button" id="theme-toggle" class="theme-btn">Light</button>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero container">
-      <div class="hero-copy">
-        <div class="pill">GNOME Shell 47–51 · CachyOS / Arch Linux</div>
-        <h1>Authentic macOS traffic lights for GNOME windows.</h1>
-        <p class="lead">
-          Convert close, minimize, and maximize controls into crisp <code>14px</code> macOS-style traffic light buttons across GTK4/Libadwaita, GTK3, <code>libdecor-gtk</code>, XWayland frames, Chrome, Firefox, Flatpaks, and Qt apps.
-        </p>
-        <div class="hero-actions">
-          <a class="btn-primary" href="https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons/releases/latest/download/macos-window-buttons@cachyos-gnome.shell-extension.zip">Download Release (.zip)</a>
-          <a class="btn-secondary" href="#install">Install Guide</a>
-          <a class="btn-secondary" href="https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons" target="_blank" rel="noopener noreferrer">View Source</a>
-        </div>
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="Documentation">
+      <div class="sidebar-group">
+        <div class="sidebar-label">Getting Started</div>
+        <a class="active" href="./">Overview</a>
+        <a href="download/">Download &amp; Install</a>
       </div>
+      <div class="sidebar-group">
+        <div class="sidebar-label">Reference</div>
+        <a href="#preview">Live Preview</a>
+        <a href="#compatibility">App Compatibility</a>
+        <a href="#settings">Extension Settings</a>
+        <a href="#license">Contributing &amp; License</a>
+      </div>
+    </aside>
 
-      <div id="preview" class="preview-card">
-        <div class="preview-controls" role="group" aria-label="Preview controls">
-          <label class="ctrl">
+    <main class="content">
+      <h1 id="_top">macOS Traffic Light Window Buttons</h1>
+      <p class="subtitle">
+        A minimal GNOME Shell 47–51 extension for CachyOS GNOME that replaces window <strong>Close</strong>, <strong>Minimize</strong>, and <strong>Maximize</strong> controls with crisp <code>14px</code> macOS traffic lights.
+      </p>
+
+      <a class="pill-cta" href="download/">Download v1.0.0 →</a>
+      <p class="cta-sub">Supports GTK4/Libadwaita, GTK3, <code>libdecor-gtk</code>, XWayland, Chrome, Firefox, Flatpaks &amp; Qt apps · MIT License</p>
+
+      <h2 id="preview">Interactive Preview</h2>
+      <div class="preview-box">
+        <div class="preview-controls">
+          <label>
             <span>Position</span>
             <select id="ctrl-position">
               <option value="left" selected>Left (macOS)</option>
               <option value="right">Right</option>
             </select>
           </label>
-          <label class="ctrl-check">
-            <input type="checkbox" id="ctrl-always-icons">
-            <span>Always show icons</span>
-          </label>
-          <label class="ctrl-check">
-            <input type="checkbox" id="ctrl-unfocused">
-            <span>Unfocused window</span>
-          </label>
-          <label class="ctrl-check">
-            <input type="checkbox" id="ctrl-dark">
-            <span>Dark mode</span>
-          </label>
+          <label><input type="checkbox" id="ctrl-always-icons"> Always show icons</label>
+          <label><input type="checkbox" id="ctrl-unfocused"> Unfocused window</label>
+          <label><input type="checkbox" id="ctrl-dark"> Dark window</label>
         </div>
 
         <div class="wallpaper-stage">
           <div id="demo-window" class="demo-window" data-position="left" data-always="false" data-unfocused="false" data-theme="light">
             <aside class="demo-sidebar">
               <div class="demo-header-slot">
-                <div class="traffic-lights" role="group" aria-label="Simulated window controls">
+                <div class="traffic-lights" role="group" aria-label="Simulated macOS buttons">
                   <button type="button" class="tl-btn tl-close" title="Close" aria-label="Close">
                     <svg viewBox="0 0 14 14" width="14" height="14" aria-hidden="true">
                       <path d="M4.35 4.35L9.65 9.65M9.65 4.35L4.35 9.65" stroke="#802e30" stroke-width="1.65" stroke-linecap="round"/>
@@ -90,18 +119,9 @@
                 </div>
               </div>
               <ul class="sidebar-items">
-                <li class="active">
-                  <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-                  <span>Search</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2.5 7.5L8 3l5.5 4.5v5.5h-4v-3.5h-3V13h-4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
-                  <span>Home</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><rect x="2.5" y="3.5" width="11" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2.5 6.5h11" stroke="currentColor" stroke-width="1.5"/></svg>
-                  <span>Desktop</span>
-                </li>
+                <li class="active">Search</li>
+                <li>Home</li>
+                <li>Desktop</li>
               </ul>
             </aside>
             <div class="demo-main">
@@ -110,153 +130,66 @@
                 <div class="demo-right-slot"></div>
               </div>
               <div class="demo-content">
-                <p class="hint">Hover the traffic lights to reveal symbols, or toggle <strong>Always show icons</strong> above.</p>
-                <div class="swatch-row">
-                  <span class="swatch"><code>#ff5c5f</code> Close</span>
-                  <span class="swatch"><code>#fac800</code> Minimize</span>
-                  <span class="swatch"><code>#34c759</code> Maximize</span>
-                </div>
+                Hover over the circles to reveal symbols, or toggle <strong>Always show icons</strong> above.
               </div>
             </div>
           </div>
         </div>
       </div>
-    </section>
 
-    <section id="install" class="section container">
-      <h2>Installation</h2>
-      <p class="section-sub">Build and install cleanly using GNOME's official extension tooling.</p>
+      <h2 id="compatibility">App Compatibility</h2>
+      <table>
+        <thead>
+          <tr><th>App / Toolkit</th><th>Status</th><th>How It Works</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>GTK4 / Libadwaita</strong> (Files, Settings, Console, Extension Manager)</td><td><span class="badge ok">Automatic</span></td><td><code>~/.config/gtk-4.0/gtk.css</code></td></tr>
+          <tr><td><strong>GTK3 &amp; <code>libdecor-gtk</code></strong> (CachyOS Hello, Alacritty, GIMP)</td><td><span class="badge ok">Automatic</span></td><td><code>~/.config/gtk-3.0/gtk.css</code></td></tr>
+          <tr><td><strong>X11 / XWayland frames</strong> (<code>mutter-x11-frames</code>)</td><td><span class="badge ok">Automatic</span></td><td>Mutter GTK4 frame styling</td></tr>
+          <tr><td><strong>Google Chrome</strong></td><td><span class="badge ok">Automatic</span></td><td>GTK button provider (with Flatpak override)</td></tr>
+          <tr><td><strong>Firefox</strong></td><td><span class="badge ok">Automatic</span></td><td>Managed <code>userChrome.css</code> &amp; <code>user.js</code></td></tr>
+          <tr><td><strong>Qt5 / Qt6 apps</strong> (Kernel Manager, SCX Manager, Btrfs Assistant)</td><td><span class="badge ok">Automatic</span></td><td><code>QT_QPA_PLATFORM=xcb;wayland</code></td></tr>
+          <tr><td><strong>Telegram Desktop</strong></td><td><span class="badge warn">App Setting</span></td><td>Enable <strong>Settings → Advanced → Use system window frame</strong></td></tr>
+          <tr><td><strong>VS Code / standard Electron</strong></td><td><span class="badge warn">App Setting</span></td><td><code>"window.titleBarStyle": "native"</code></td></tr>
+          <tr><td><strong>Custom frameless apps</strong> (Antigravity <code>--agy-custom-window-controls=1</code>)</td><td><span class="badge muted">Not Supported</span></td><td>Hardcodes <code>titleBarStyle: 'hidden'</code> in DOM</td></tr>
+        </tbody>
+      </table>
 
-      <div class="code-grid">
-        <div class="card">
-          <div class="card-head">
-            <h3>1. Install from Release or Source</h3>
-            <button type="button" class="copy-btn" data-copy="install-cmd">Copy</button>
-          </div>
-          <pre id="install-cmd"><code>curl -LO https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons/releases/latest/download/macos-window-buttons@cachyos-gnome.shell-extension.zip
-gnome-extensions install --force macos-window-buttons@cachyos-gnome.shell-extension.zip</code></pre>
-          <p class="note">
-            <strong>Wayland note:</strong> Do a full <strong>Log Out</strong> and <strong>Log In</strong> once (not Lock Screen) so <code>gnome-shell</code> detects the newly installed extension folder, then run:
-          </p>
-          <div class="inline-cmd">
-            <code id="enable-cmd">gnome-extensions enable macos-window-buttons@cachyos-gnome</code>
-            <button type="button" class="copy-btn" data-copy="enable-cmd">Copy</button>
-          </div>
-        </div>
+      <h2 id="settings">Extension Settings</h2>
+      <table>
+        <thead>
+          <tr><th>Option</th><th>Default</th><th>Description</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Button position</strong></td><td><code>Left (macOS)</code></td><td>Left (<code>close,minimize,maximize:</code>) or Right (<code>:minimize,maximize,close</code>)</td></tr>
+          <tr><td><strong>Always show button icons</strong></td><td><code>false</code></td><td>Keep symbols visible at rest instead of only on hover</td></tr>
+          <tr><td><strong>Dim unfocused windows</strong></td><td><code>true</code></td><td>Render background window circles as subtle gray until hovered</td></tr>
+          <tr><td><strong>Style Firefox titlebar</strong></td><td><code>true</code></td><td>Manage Firefox <code>chrome/userChrome.css</code> automatically</td></tr>
+          <tr><td><strong>Use Mutter frames for Qt apps</strong></td><td><code>true</code></td><td>Export <code>QT_QPA_PLATFORM=xcb;wayland</code> for Qt apps</td></tr>
+        </tbody>
+      </table>
 
-        <div class="card">
-          <div class="card-head">
-            <h3>2. Enable for All Flatpak Apps</h3>
-            <button type="button" class="copy-btn" data-copy="flatpak-cmd">Copy</button>
-          </div>
-          <p class="card-desc">
-            Flatpak sandboxes isolate <code>~/.config/gtk-3.0</code> and <code>~/.config/gtk-4.0</code> by default. Grant read-only access once for all installed and future Flatpaks:
-          </p>
-          <pre id="flatpak-cmd"><code>flatpak override --user \
-  --filesystem=xdg-config/gtk-3.0:ro \
-  --filesystem=xdg-config/gtk-4.0:ro \
-  --filesystem=xdg-data/icons:ro \
-  --env='QT_QPA_PLATFORM=xcb;wayland'</code></pre>
-          <p class="note">Revert anytime with <code>flatpak override --user --reset</code>.</p>
-        </div>
-      </div>
-    </section>
+      <h2 id="license">Contributing &amp; License</h2>
+      <p>
+        Created and maintained by <strong>Animesh Gupta</strong> (<a href="https://github.com/agupta07505" target="_blank" rel="noopener noreferrer">@agupta07505</a>). Contributions and pull requests are welcome on <a href="https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons" target="_blank" rel="noopener noreferrer">GitHub</a>.
+      </p>
+      <p>
+        Licensed under the <a href="https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a> — free for anyone to use, modify, and redistribute.
+      </p>
 
-    <section id="compatibility" class="section container">
-      <h2>App Compatibility Matrix</h2>
-      <p class="section-sub">Honest breakdown across Linux desktop toolkits on GNOME Wayland and XWayland.</p>
+      <footer class="doc-footer">
+        <a href="download/">Download v1.0.0 →</a> · Copyright © 2026 Animesh Gupta · MIT License
+      </footer>
+    </main>
 
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>App / Toolkit</th>
-              <th>Status</th>
-              <th>How It Works / Notes</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>GTK4 / Libadwaita</strong> (Files, Settings, Console, Extension Manager, Gaze GUI)</td>
-              <td><span class="badge ok">Automatic</span></td>
-              <td>Styled via <code>~/.config/gtk-4.0/gtk.css</code></td>
-            </tr>
-            <tr>
-              <td><strong>GTK3 &amp; <code>libdecor-gtk</code></strong> (CachyOS Hello, Alacritty, GIMP)</td>
-              <td><span class="badge ok">Automatic</span></td>
-              <td>Styled via <code>~/.config/gtk-3.0/gtk.css</code></td>
-            </tr>
-            <tr>
-              <td><strong>X11 / XWayland native frames</strong> (<code>mutter-x11-frames</code>)</td>
-              <td><span class="badge ok">Automatic</span></td>
-              <td>Rendered by Mutter using GTK4 CSS</td>
-            </tr>
-            <tr>
-              <td><strong>Google Chrome</strong></td>
-              <td><span class="badge ok">Automatic</span></td>
-              <td>Uses GTK button styling (Flatpak needs the override above)</td>
-            </tr>
-            <tr>
-              <td><strong>Firefox</strong></td>
-              <td><span class="badge ok">Automatic</span></td>
-              <td>Managed <code>chrome/userChrome.css</code> &amp; <code>user.js</code> in detected profiles</td>
-            </tr>
-            <tr>
-              <td><strong>Qt5 / Qt6 apps</strong> (Kernel Manager, SCX Manager, Btrfs Assistant)</td>
-              <td><span class="badge ok">Automatic</span></td>
-              <td>Sets <code>QT_QPA_PLATFORM=xcb;wayland</code> for Mutter XWayland frames</td>
-            </tr>
-            <tr>
-              <td><strong>Telegram Desktop</strong></td>
-              <td><span class="badge warn">App Setting</span></td>
-              <td>Enable <strong>Settings → Advanced → Use system window frame</strong> &amp; restart</td>
-            </tr>
-            <tr>
-              <td><strong>VS Code / standard Electron</strong></td>
-              <td><span class="badge warn">App Setting</span></td>
-              <td>Set <code>"window.titleBarStyle": "native"</code> in settings</td>
-            </tr>
-            <tr>
-              <td><strong>Custom frameless apps</strong> (e.g. Antigravity <code>--agy-custom-window-controls=1</code>)</td>
-              <td><span class="badge muted">Not Supported</span></td>
-              <td>Hardcodes <code>titleBarStyle: 'hidden'</code> and draws custom HTML/DOM buttons</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section id="settings" class="section container">
-      <h2>Extension Settings &amp; Management</h2>
-      <div class="grid-3">
-        <div class="card">
-          <h3>Traffic Light Behavior</h3>
-          <ul>
-            <li><strong>Button position</strong>: Left (macOS) or Right</li>
-            <li><strong>Always show button icons</strong>: Show symbols at rest or on hover</li>
-            <li><strong>Dim unfocused windows</strong>: Subtle gray dots on background windows</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Extra App Compatibility</h3>
-          <ul>
-            <li><strong>Style Firefox titlebar</strong>: Manages <code>userChrome.css</code> cleanly</li>
-            <li><strong>Use Mutter frames for Qt apps</strong>: Exports <code>QT_QPA_PLATFORM=xcb;wayland</code></li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>CLI Management</h3>
-          <pre class="compact"><code>gnome-extensions prefs macos-window-buttons@cachyos-gnome
-gnome-extensions disable macos-window-buttons@cachyos-gnome
-gnome-extensions uninstall macos-window-buttons@cachyos-gnome</code></pre>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer container">
-    <span>Built for CachyOS GNOME · <a href="https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons" target="_blank" rel="noopener noreferrer">agupta07505/CachyOS-GNOME-MacOS-Window-Buttons</a></span>
-  </footer>
+    <aside class="toc" aria-label="On this page">
+      <div class="toc-title">On this page</div>
+      <a href="#preview">Interactive Preview</a>
+      <a href="#compatibility">App Compatibility</a>
+      <a href="#settings">Extension Settings</a>
+      <a href="#license">Contributing &amp; License</a>
+    </aside>
+  </div>
 
   <script src="app.js"></script>
 </body>
