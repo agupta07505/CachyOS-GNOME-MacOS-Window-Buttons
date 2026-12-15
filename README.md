@@ -2,6 +2,8 @@
 
 A lightweight GNOME Shell extension (GNOME 47–51 / CachyOS GNOME) that turns window close, minimize, and maximize controls into macOS-style traffic light buttons (`14px` circles with `#ff5c5f`, `#fac800`, and `#34c759` fills, crisp `1px` borders, hover-revealed `×` / `−` / diagonal-triangle glyphs, and dimmed unfocused `:backdrop` state).
 
+**Website & Interactive Preview:** https://agupta07505.github.io/CachyOS-GNOME-MacOS-Window-Buttons/
+
 ## Features
 
 - **Configurable Left / Right placement**: Switch between macOS left (`close,minimize,maximize:`) and right (`:minimize,maximize,close`) instantly.
