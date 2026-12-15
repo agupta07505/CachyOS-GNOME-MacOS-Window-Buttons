@@ -30,6 +30,15 @@ A lightweight GNOME Shell extension (GNOME 47–51 / CachyOS GNOME) that turns w
 
 ## Installation
 
+### Option A: Install from GitHub Release (Fastest)
+
+```bash
+curl -LO https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons/releases/latest/download/macos-window-buttons@cachyos-gnome.shell-extension.zip
+gnome-extensions install --force macos-window-buttons@cachyos-gnome.shell-extension.zip
+```
+
+### Option B: Build from Source
+
 ```bash
 git clone https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons.git
 cd CachyOS-GNOME-MacOS-Window-Buttons

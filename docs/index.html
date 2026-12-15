@@ -37,7 +37,8 @@
           Convert close, minimize, and maximize controls into crisp <code>14px</code> macOS-style traffic light buttons across GTK4/Libadwaita, GTK3, <code>libdecor-gtk</code>, XWayland frames, Chrome, Firefox, Flatpaks, and Qt apps.
         </p>
         <div class="hero-actions">
-          <a class="btn-primary" href="#install">Install Extension</a>
+          <a class="btn-primary" href="https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons/releases/latest/download/macos-window-buttons@cachyos-gnome.shell-extension.zip">Download Release (.zip)</a>
+          <a class="btn-secondary" href="#install">Install Guide</a>
           <a class="btn-secondary" href="https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons" target="_blank" rel="noopener noreferrer">View Source</a>
         </div>
       </div>
@@ -129,14 +130,10 @@
       <div class="code-grid">
         <div class="card">
           <div class="card-head">
-            <h3>1. Clone, Pack &amp; Install</h3>
+            <h3>1. Install from Release or Source</h3>
             <button type="button" class="copy-btn" data-copy="install-cmd">Copy</button>
           </div>
-          <pre id="install-cmd"><code>git clone https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons.git
-cd CachyOS-GNOME-MacOS-Window-Buttons
-glib-compile-schemas schemas/
-gnome-extensions pack --force --extra-source=lib \
-  --schema=schemas/org.gnome.shell.extensions.macos-window-buttons.gschema.xml
+          <pre id="install-cmd"><code>curl -LO https://github.com/agupta07505/CachyOS-GNOME-MacOS-Window-Buttons/releases/latest/download/macos-window-buttons@cachyos-gnome.shell-extension.zip
 gnome-extensions install --force macos-window-buttons@cachyos-gnome.shell-extension.zip</code></pre>
           <p class="note">
             <strong>Wayland note:</strong> Do a full <strong>Log Out</strong> and <strong>Log In</strong> once (not Lock Screen) so <code>gnome-shell</code> detects the newly installed extension folder, then run:
