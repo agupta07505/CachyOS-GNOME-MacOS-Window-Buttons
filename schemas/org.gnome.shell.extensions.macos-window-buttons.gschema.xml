@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="macos-window-buttons@cachyos-gnome">
+  <schema id="org.gnome.shell.extensions.macos-window-buttons"
+          path="/org/gnome/shell/extensions/macos-window-buttons/">
+    <key name="button-position" type="s">
+      <choices>
+        <choice value="left"/>
+        <choice value="right"/>
+      </choices>
+      <default>'left'</default>
+      <summary>Window button position</summary>
+      <description>Side of the window titlebar where close, minimize, and maximize buttons appear.</description>
+    </key>
+    <key name="always-show-icons" type="b">
+      <default>false</default>
+      <summary>Always show button icons</summary>
+      <description>Show close, minimize, and maximize symbols inside the circles at all times instead of only on hover.</description>
+    </key>
+    <key name="dim-unfocused" type="b">
+      <default>true</default>
+      <summary>Dim unfocused window buttons</summary>
+      <description>Render unfocused window buttons as subtle gray circles until hovered, matching native macOS behavior.</description>
+    </key>
+    <key name="firefox-theme" type="b">
+      <default>true</default>
+      <summary>Style Firefox titlebar buttons</summary>
+      <description>Install macOS traffic light CSS into Firefox profiles via chrome/userChrome.css.</description>
+    </key>
+    <key name="qt-xcb-frames" type="b">
+      <default>true</default>
+      <summary>Use Mutter frames for Qt apps</summary>
+      <description>Set QT_QPA_PLATFORM=xcb so Qt5/Qt6 apps use Mutter window frames with macOS buttons.</description>
+    </key>
+    <key name="qt-env-managed" type="b">
+      <default>false</default>
+      <summary>Internal managed Qt env flag</summary>
+      <description>Whether QT_QPA_PLATFORM was set by this extension.</description>
+    </key>
+    <key name="saved-layout-active" type="b">
+      <default>false</default>
+      <summary>Internal saved layout flag</summary>
+      <description>Whether previous-button-layout holds the user's pre-extension button-layout.</description>
+    </key>
+    <key name="previous-button-layout" type="s">
+      <default>'appmenu:close'</default>
+      <summary>Previous window button layout</summary>
+      <description>Original org.gnome.desktop.wm.preferences button-layout restored when the extension is disabled.</description>
+    </key>
+  </schema>
+</schemalist>

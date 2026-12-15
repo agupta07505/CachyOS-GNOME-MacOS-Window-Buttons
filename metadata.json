@@ -1,0 +1,14 @@
+{
+  "uuid": "macos-window-buttons@cachyos-gnome",
+  "name": "macOS Window Buttons",
+  "description": "Converts window close, minimize, and maximize buttons to macOS traffic lights across GNOME, GTK4/Libadwaita, GTK3, and XWayland frames.",
+  "shell-version": [
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.macos-window-buttons",
+  "version": 1
+}
